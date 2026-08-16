@@ -1,4 +1,3 @@
-````markdown
 # Node.js Practical Assignments 🚀
 
 This repository contains five practical assignments completed using Node.js and the built-in HTTP module. Each assignment demonstrates a different concept, including HTTP servers, HTML responses, JSON APIs, route handling, and a personal portfolio server.
